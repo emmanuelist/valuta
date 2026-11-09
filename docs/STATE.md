@@ -1,9 +1,9 @@
 # State
-_Last verified: 2026-10-27 18:45 UTC (branch 7-film-link → main)_
+_Last verified: 2026-11-09 (main)_
 
 **Thesis:** Salaries agreed in pesos, reais or euros, paid in USDC on Arc at the Chainlink rate that was live on payday, however late it settles and whoever settles it.
-**Milestone:** M4 · Submitted (#8) · **Effective deadline:** 2026-10-27 22:00 UTC (hard: 2026-11-02 04:59 UTC)
-**Next action:** wait for the review (DoraHacks shows Valuta "Under Review"). After judging: end payrolls 1–3, reclaim the reserves, sweep the six wallets to the builder's exchange address (mainnet writes; confirm first)
+**Milestone:** M4 · **Won**: Valuta is listed among the Arc Studio Microgrant winners (DoraHacks winners page, 2026-11-09; 371 submissions) · **Effective deadline:** 2026-10-27 22:00 UTC (hard: 2026-11-02 04:59 UTC)
+**Next action:** the builder completes DoraHacks' payout verification (the $500 USDC goes to a wallet they name there). Then clean up: settle anything due, `end` payrolls 1–3, `reclaim` the reserves, sweep the six wallets to the builder's exchange address (mainnet writes; confirm first)
 **Blocked on:** nothing
 
 ## Works (verified this session)

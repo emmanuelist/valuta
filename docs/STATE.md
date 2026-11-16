@@ -1,9 +1,9 @@
 # State
-_Last verified: 2026-11-09 (main)_
+_Last verified: 2026-11-16 13:50 UTC (main)_
 
 **Thesis:** Salaries agreed in pesos, reais or euros, paid in USDC on Arc at the Chainlink rate that was live on payday, however late it settles and whoever settles it.
 **Milestone:** M4 · **Won**: Valuta is listed among the Arc Studio Microgrant winners (DoraHacks winners page, 2026-11-09; 371 submissions) · **Effective deadline:** 2026-10-27 22:00 UTC (hard: 2026-11-02 04:59 UTC)
-**Next action:** the builder completes DoraHacks' payout verification (the $500 USDC goes to a wallet they name there). Then clean up: settle anything due, `end` payrolls 1–3, `reclaim` the reserves, sweep the six wallets to the builder's exchange address (mainnet writes; confirm first)
+**Next action:** none required. The builder completes DoraHacks' payout verification for the $500 grant; the demo funds are back with the builder (E-037)
 **Blocked on:** nothing
 
 ## Works (verified this session)
@@ -23,9 +23,9 @@ _Last verified: 2026-11-09 (main)_
 | What | Network | Address / URL | Last checked |
 |---|---|---|---|
 | **Valuta v2** | **Arc mainnet** | `0x7d209Fbd9999C8fe37b4e6B3CCeF41DbbAF3252a` | 2026-10-27 16:00 UTC |
-| Payroll #1: MXN 1.00 daily, 14:00 UTC | v2 | id 1: nothing due until 10-28 14:00 | 2026-10-27 15:50 UTC |
-| Payroll #2: BRL 0.10 every 2 h (36 paydays) | v2 | id 2: 27 settled (No. 27 by STRANGER through the app, on film, E-034) | 2026-10-27 18:02 UTC |
-| Payroll #3: EUR 0.01 daily at 14:00 UTC, to 12-04 | v2 | id 3: 2 settled; next due 10-28 14:00 | 2026-10-27 15:52 UTC |
+| Payroll #1: MXN 1.00 daily, 14:00 UTC | v2 | id 1: **ended** 16 Nov, 20 of 20 settled, reserve reclaimed | 2026-11-16 13:44 UTC |
+| Payroll #2: BRL 0.10 every 2 h (36 paydays) | v2 | id 2: **ended** 16 Nov, 36 of 36 settled (No. 27 by STRANGER on film, E-034), reserve reclaimed | 2026-11-16 13:44 UTC |
+| Payroll #3: EUR 0.01 daily at 14:00 UTC | v2 | id 3: **ended** 16 Nov after 21 paydays, all settled, reserve reclaimed | 2026-11-16 13:44 UTC |
 | **The app (production)** | Vercel | https://valuta-arc.vercel.app | 2026-10-27 16:15 UTC |
 | Studio project | studio.arc.io | https://studio.arc.io/app/ad133b3b-d828-4323-88f3-5be7b8f0bad4 | 2026-10-27 |
 | Repo (public since 2026-10-27 18:40 UTC) | GitHub | https://github.com/emmanuelist/valuta | 2026-10-27 |
@@ -35,7 +35,7 @@ _Last verified: 2026-11-09 (main)_
 - Rebuild: `scripts/studio.ts` (Studio chapter), `scripts/settle-final.sh` (settle take, sends a real settle), then `film:cut`, render, score, master.
 
 ## Broken or unverified
-- The keeper was restarted at 18:01 UTC after the film's settle; it runs only while this session and laptop are up.
+- The keeper is retired: all three payrolls are ended (E-037).
 - The app's "Settled N payday" receipt can be skipped by the post-confirmation refetch (E-033). The payslip still shows the settlement. Not fixed: it would take a Studio turn.
 - The initial chunk is 492 kB gzipped (accepted, D-023).
 

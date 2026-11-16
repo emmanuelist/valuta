@@ -83,7 +83,7 @@ No install needed for the same check in the app: **Try to cheat it** runs these 
 
 **Lateness changes nothing, to the second.** Payroll 2 pays BRL 0.10 every two hours. Overnight on 26 Oct the builder's laptop slept, and its keeper settled four paydays at once at 06:46 UTC, up to 6 h 46 m late, in [one transaction](https://explorer.arc.io/tx/0xdd5ce0466ec0270f1d1e6573763b2dc4fff6b3a4c854925c5d77556fd8e5a190). Each still got its own round. The 00:00 payday paid at round 207, because round 208 was published sixteen seconds later, at 00:00:16. The 02:00, 04:00 and 06:00 paydays paid at round 208 ([E-024](docs/EVIDENCE.md)).
 
-**It keeps running.** Payroll 3 pays EUR 0.01 a day until 4 Dec ([E-023](docs/EVIDENCE.md)). The builder's keeper settles paydays only while their laptop is on, and not at all after 28 Oct. From then on, due paydays wait with their amounts already fixed, and anyone can settle them.
+**The demo payrolls have ended.** After judging, on 16 Nov, the employer ended payrolls 1–3. First the 32 paydays still due were settled, each at its own payday's round, because the contract refuses to release a reserve while pay is due. Then the reserves were reclaimed ([E-037](docs/EVIDENCE.md)). Every payslip stays on chain, and the app still reads them all.
 
 Every mainnet transaction, with gas and receipts, is in [`docs/EVIDENCE.md`](docs/EVIDENCE.md).
 
@@ -158,7 +158,7 @@ Naming these is cheaper than having a judge find them.
 - **The demo payrolls are wallets the builder controls.** Every function is permissionless, so anyone can create a payroll or settle a due payday.
 - **The fixing can lag the market.** Chainlink FX feeds here update on a 24-hour heartbeat or a 0.3–0.5% deviation, so a payday's rate can be up to 25 hours old. It is a published fixing, not an execution price.
 - **Phase boundaries.** A payday that straddles a Chainlink aggregator phase change can't be proven by `settle` (`UnprovableRound`). All feeds are in phase 1 today.
-- **Someone has to send the transaction.** A local keeper settles payrolls 1–3 while the builder's laptop is on, until 28 Oct. Any payday left unsettled waits as due and can be settled later by anyone, at the same amount.
+- **Someone has to send the transaction.** During judging a local keeper settled the demo payrolls while the builder's laptop was on. A payday left unsettled waits as due and can be settled later by anyone, at the same amount.
 - **Amounts are cents, not salaries**, because this is real money on mainnet.
 
 ## Where it goes next
